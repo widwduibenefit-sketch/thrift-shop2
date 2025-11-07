@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Vintage Corduroy Jacket",
+    "price": 42.0,
+    "condition": "Good",
+    "brand": "Levi's",
+    "description": "Warm corduroy jacket, classic fit. Minor signs of wear.",
+    "image": "/placeholder.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Retro Knit Sweater",
+    "price": 29.5,
+    "condition": "Excellent",
+    "brand": "Handmade",
+    "description": "Cozy knit sweater with colorful stripe detail.",
+    "image": "/placeholder.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Mid-century Lamp",
+    "price": 35.0,
+    "condition": "Good",
+    "brand": "Unknown",
+    "description": "Brass base, simple linen shade \u2014 perfect for desks.",
+    "image": "/placeholder.jpg"
+  }
+]
